@@ -523,5 +523,255 @@
       "font_scale": 2.0,
       "theme": "light"
     }
+  },
+  {
+    "id": "bd_tara",
+    "platform": "ios",
+    "profile": "College student, 20, taps fast, skips every text, dark mode.",
+    "goal": "Reach the food list as fast as possible and claim or add dishes, skipping optional steps.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone 17",
+      "ios": 26,
+      "text_size": "medium",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "bd_george",
+    "platform": "ios",
+    "profile": "Retired engineer, 80, the largest accessibility text, increased contrast, reduced motion.",
+    "goal": "Complete one event: every button must stay readable and reachable.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone 17e",
+      "ios": 26,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "light",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "bd_aisha",
+    "platform": "ios",
+    "profile": "Office manager, 34, plans team lunches, extra-large text.",
+    "goal": "Create an event, use the shopping list and split the expenses between people.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone Air",
+      "ios": 26,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_ben",
+    "platform": "ios",
+    "profile": "Dad, 41, plans a kids' birthday, leaves the app in the middle of things and comes back.",
+    "goal": "Start an event, leave the app halfway (relaunch), come back and finish it without losing anything.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone 17 Pro",
+      "ios": 26,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_claire",
+    "platform": "ios",
+    "profile": "Lawyer, 55, reads every word including the fine print, larger accessibility text.",
+    "goal": "Read every screen, settings, terms and privacy included, and check that no text is cut off.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPhone 17 Pro Max",
+      "ios": 26,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_kim",
+    "platform": "ios",
+    "profile": "Home cook, 30, uses an iPad on the kitchen counter.",
+    "goal": "Plan a dinner on the iPad and judge whether the layout uses the big screen well.",
+    "locale": "en-US",
+    "geo": [
+      37.7749,
+      -122.4194
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M3)",
+      "ios": 26,
+      "text_size": "large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_pat",
+    "platform": "android",
+    "profile": "Student, 22, dark mode everywhere, taps fast.",
+    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_7, 100% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "bd_maria",
+    "platform": "android",
+    "profile": "Teacher, 47, uses the family tablet.",
+    "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_tablet, 100% font",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_sam",
+    "platform": "android",
+    "profile": "Delivery rider, 27, red-green color blind, cheap phone, flaky connection.",
+    "goal": "Create an event and add dishes on a flaky connection; check nothing is lost.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_3a, 114% font",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia",
+      "network": "flaky"
+    }
+  },
+  {
+    "id": "bd_nora",
+    "platform": "android",
+    "profile": "Nurse, 39, larger font, plans a church potluck.",
+    "goal": "Host a Thanksgiving potluck for 12: create the event, build the food list, set the time and place, then look at what guests would see.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_6, 150% font",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_dev",
+    "platform": "android",
+    "profile": "Engineer, 33, tries odd input: emoji, accents, very long text.",
+    "goal": "Fill every text field with emoji, accents and very long text, then edit and delete things.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_8, 100% font",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "bd_june",
+    "platform": "android",
+    "profile": "Retired, 70, small phone, largest font, careful with every button.",
+    "goal": "Understand what the app is for and finish one event without help.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "Nexus 5, 160% font",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.6,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_luis",
+    "platform": "android",
+    "profile": "Office worker, 29, one hand on the bus, Spanish phone, normal text.",
+    "goal": "Finish an event in short sessions, leaving the app and coming back.",
+    "locale": "es-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_4, 100% font",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "bd_amy",
+    "platform": "android",
+    "profile": "Designer, 31, notices misaligned pixels and cut labels.",
+    "goal": "Explore every tab and screen and judge whether it is polished enough to pay for.",
+    "locale": "en-US",
+    "geo": [
+      39.7392,
+      -104.9903
+    ],
+    "device": {
+      "name": "pixel_5, 114% font",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   }
 ]
